@@ -3,28 +3,25 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ivan-j-chavez-m"><img src="https://img.shields.io/badge/LinkedIn-ff2e97?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:ivan9406@hotmail.com"><img src="https://img.shields.io/badge/Correo-00f0ff?style=for-the-badge&logo=microsoftoutlook&logoColor=0d0221" alt="Correo"></a>
+  <a href="https://www.linkedin.com/in/ivan-j-chavez-m"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28"></a>
+  <a href="mailto:ivan9406@hotmail.com"><img src="https://img.shields.io/badge/Correo-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Correo" height="28"></a>
 </p>
 
 ## ▶ SOBRE MI
 
 Soy ingeniero en sistemas computacionales y desarrollador full stack. Construyo servicios REST y microservicios, conecto plataformas web y móviles, y me importa que el código sea limpio, mantenible y que dure.
 
-```text
-> nombre ........ Iván Josafat Chávez Márquez
-> base .......... Ciudad de México, MX
-> modo .......... Full Stack
-> siempre ....... aprendiendo algo nuevo
-```
+<p align="center">
+  <img src="assets/terminal.svg" alt="Terminal: Iván Josafat Chávez Márquez, Ciudad de México, full stack, siempre aprendiendo algo nuevo" width="100%">
+</p>
 
 ## 🕹️ STACK PRINCIPAL
 
 <p>
-  <img src="https://img.shields.io/badge/Java-ff2e97?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Spring_Boot-ff2e97?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/React-ff2e97?style=for-the-badge&logo=react&logoColor=white" alt="React">
-  <img src="https://img.shields.io/badge/JavaScript-ff2e97?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" height="28">
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" height="28">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" height="28">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" height="28">
 </p>
 
 ## 🎒 INVENTARIO
@@ -135,5 +132,6 @@ Amazon Web Services · julio 2026<br>
 
 <p align="center">
   <b>🪙 INSERT COIN</b> para platicar de código, café o el próximo proyecto.<br>
-  <a href="https://www.linkedin.com/in/ivan-j-chavez-m">LinkedIn</a> · <a href="mailto:ivan9406@hotmail.com">Correo</a>
+  <a href="https://www.linkedin.com/in/ivan-j-chavez-m"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28"></a>
+  <a href="mailto:ivan9406@hotmail.com"><img src="https://img.shields.io/badge/Correo-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Correo" height="28"></a>
 </p>
