@@ -7,9 +7,9 @@
   <a href="mailto:ivan9406@hotmail.com"><img src="https://img.shields.io/badge/Correo-00f0ff?style=for-the-badge&logo=microsoftoutlook&logoColor=0d0221" alt="Correo"></a>
 </p>
 
-## ▶ PRESS START
+## ▶ SOBRE MI
 
-Soy ingeniero en sistemas y desarrollador full stack. Construyo servicios REST y microservicios, conecto plataformas web y móviles, y me importa que el código sea limpio, mantenible y que dure.
+Soy ingeniero en sistemas computacionales y desarrollador full stack. Construyo servicios REST y microservicios, conecto plataformas web y móviles, y me importa que el código sea limpio, mantenible y que dure.
 
 ```text
 > nombre ........ Iván Josafat Chávez Márquez
@@ -18,7 +18,7 @@ Soy ingeniero en sistemas y desarrollador full stack. Construyo servicios REST y
 > siempre ....... aprendiendo algo nuevo
 ```
 
-## 🕹️ PLAYER ONE · STACK PRINCIPAL
+## 🕹️ STACK PRINCIPAL
 
 <p>
   <img src="https://img.shields.io/badge/Java-ff2e97?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
