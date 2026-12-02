@@ -112,14 +112,8 @@ Soy ingeniero en sistemas computacionales y desarrollador full stack. Construyo 
 ## 🏆 LOGROS DESBLOQUEADOS
 
 <a href="https://www.credly.com/badges/d326f011-2764-4329-9c8a-f4caebb867f1/public_url">
-  <img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/linkedin_thumb_image.png" alt="AWS Certified Cloud Practitioner" width="110" align="left" hspace="12">
+  <img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/linkedin_thumb_image.png" alt="AWS Certified Cloud Practitioner" width="150">
 </a>
-
-**AWS Certified Cloud Practitioner**<br>
-Amazon Web Services · julio 2026<br>
-[Ver credencial en Credly](https://www.credly.com/badges/d326f011-2764-4329-9c8a-f4caebb867f1/public_url)
-
-<br clear="left">
 
 ## 📊 HIGH SCORE
 
